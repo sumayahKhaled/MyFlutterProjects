@@ -1,1 +1,1 @@
-![ScreenShot](./loginScreen/image-1.png)
+![ScreenShot](image-1.png)
